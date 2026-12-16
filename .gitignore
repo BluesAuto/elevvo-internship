@@ -1,6 +1,7 @@
-# Datasets
-data/*
-!data/.gitkeep
+# Datasets (Download but do not commit)
+# **/ means "any directory", used to ignore any data folder in the project but not .gitkeep inside.
+**/data/*
+!**/data/.gitkeep
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
